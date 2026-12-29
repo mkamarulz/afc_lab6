@@ -1,0 +1,6 @@
+{
+  "name": "PY NFC Wallet",
+  "description": "Teaching demo of an NFC stored-value transit card wallet for the MRT Putrajaya Line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
